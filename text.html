@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio | Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #0f172a; 
+        }
+    </style>
+</head>
+
+<body class="text-slate-300">
+
+    <nav class="fixed w-full z-50 bg-[#0f172a]/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter uppercase text-white">Afonso Dev</span>
+            <div class="space-x-8 font-medium">
+                <a href="#sobre" class="hover:text-blue-400 transition text-slate-300">Sobre</a>
+                <a href="#projetos" class="hover:text-blue-400 transition text-slate-300">Projetos</a>
+                <a href="#contato" class="hover:text-blue-400 transition text-slate-300">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left">
+                <span class="inline-block px-4 py-1.5 mb-4 text-xs font-bold tracking-widest text-blue-400 uppercase bg-blue-900/30 rounded-full">
+                    Disponível para novos projetos
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight text-white">
+                    Desenvolvedor <span class="text-blue-500">Full Stack</span> & Criativo.
+                </h1>
+                <p class="text-lg text-slate-400 mb-8 leading-relaxed max-w-xl">
+                    Olá! Eu sou Afonso Dev. Transformo ideias complexas em interfaces simples e modernas utilizando as melhores tecnologias do mercado.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#projetos" class="bg-blue-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-blue-700 transition shadow-xl shadow-blue-900/20 text-center">
+                        Ver Projetos
+                    </a>
+                    <a href="#contato" class="bg-slate-800 text-white border border-slate-700 px-8 py-4 rounded-2xl font-bold hover:bg-slate-700 transition text-center">
+                        Fale Comigo
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end">
+                <div class="relative w-84 h-84 md:w-80 md:h-80">
+                    <img src="1.png" alt="Minha Foto" class=" object-cover w-full h-full shadow-2xl  transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 flex items-center gap-3 text-white">
+                        <span class="w-10 h-1 bg-blue-500 rounded-full"></span>
+                        Sobre mim
+                    </h2>
+                    <p class="text-lg text-slate-400 mb-6">
+                        Sou um desenvolvedor focado em criar experiências digitais fluidas. Acredito que o design e o código devem caminhar juntos para resolver problemas reais.
+                    </p>
+                    <div class="flex gap-10">
+                        <div>
+                            <span class="block text-3xl font-extrabold text-blue-500">+2 anos</span>
+                            <span class="text-sm text-slate-500 uppercase font-bold">Experiência</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-extrabold text-blue-500">+15</span>
+                            <span class="text-sm text-slate-500 uppercase font-bold">Projetos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-5 py-2 bg-slate-800 border border-slate-700 rounded-xl font-bold text-slate-300 shadow-sm hover:border-blue-500 transition">JavaScript</span>
+                    <span class="px-5 py-2 bg-slate-800 border border-slate-700 rounded-xl font-bold text-slate-300 shadow-sm hover:border-blue-500 transition">React.js</span>
+                    <span class="px-5 py-2 bg-slate-800 border border-slate-700 rounded-xl font-bold text-slate-300 shadow-sm hover:border-blue-500 transition">Node.js</span>
+                    <span class="px-5 py-2 bg-slate-800 border border-slate-700 rounded-xl font-bold text-slate-300 shadow-sm hover:border-blue-500 transition">Tailwind</span>
+                    <span class="px-5 py-2 bg-slate-800 border border-slate-700 rounded-xl font-bold text-slate-300 shadow-sm hover:border-blue-500 transition">Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#0f172a]">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-16 text-white">O que os clientes dizem</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-800/40 p-8 rounded-3xl border border-slate-800 relative group hover:bg-slate-800 hover:border-slate-700 transition-all duration-300">
+                    <span class="absolute top-4 left-6 text-6xl text-blue-500/20 font-serif">“</span>
+                    <p class="text-slate-400 italic mb-8 relative z-10 leading-relaxed">Excelente profissional. Conseguiu transformar uma ideia abstrata em um produto funcional e muito rápido.</p>
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full mb-3 flex items-center justify-center text-white font-bold">RC</div>
+                        <h4 class="font-bold text-white">Ricardo Costa</h4>
+                        <p class="text-sm text-slate-500">CEO, TechFlow</p>
+                    </div>
+                </div>
+                <div class="bg-slate-800/40 p-8 rounded-3xl border border-slate-700 relative group hover:bg-slate-800 transition-all duration-300 transform md:-translate-y-4">
+                    <span class="absolute top-4 left-6 text-6xl text-blue-500/20 font-serif">“</span>
+                    <p class="text-slate-400 italic mb-8 relative z-10 leading-relaxed">O design ficou impecável e a performance no mobile é absurda. Recomendo muito o trabalho!</p>
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-12 bg-green-500 rounded-full mb-3 flex items-center justify-center text-white font-bold">AM</div>
+                        <h4 class="font-bold text-white">Ana Martins</h4>
+                        <p class="text-sm text-slate-500">Product Manager</p>
+                    </div>
+                </div>
+                <div class="bg-slate-800/40 p-8 rounded-3xl border border-slate-800 relative group hover:bg-slate-800 hover:border-slate-700 transition-all duration-300">
+                    <span class="absolute top-4 left-6 text-6xl text-blue-500/20 font-serif">“</span>
+                    <p class="text-slate-400 italic mb-8 relative z-10 leading-relaxed">Código limpo e fácil de manter. Um dos melhores desenvolvedores com quem já trabalhei.</p>
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full mb-3 flex items-center justify-center text-white font-bold">JP</div>
+                        <h4 class="font-bold text-white">João Pereira</h4>
+                        <p class="text-sm text-slate-500">CTO, Startup X</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-24 bg-slate-900/50 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-white">Projetos em Destaque</h2>
+            <div id="project-grid" class="grid md:grid-cols-2 gap-10"></div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-[#0f172a] pt-24 pb-12 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-4 text-white">Vamos construir algo juntos?</h2>
+            <p class="text-slate-400 mb-10 max-w-lg mx-auto">Estou disponível para novos projetos e parcerias estratégicas.</p>
+            
+            <a href="mailto:seuemail@exemplo.com" class="text-2xl md:text-4xl font-black text-blue-500 hover:text-blue-400 transition mb-12 block">
+                seuemail@exemplo.com
+            </a>
+
+            <div class="flex justify-center gap-8 mb-12">
+                <a href="#" class="font-bold text-slate-500 hover:text-white transition">LinkedIn</a>
+                <a href="#" class="font-bold text-slate-500 hover:text-white transition">GitHub</a>
+                <a href="#" class="font-bold text-slate-500 hover:text-white transition">Instagram</a>
+            </div>
+
+            <p class="text-sm text-slate-600">© 2026 Afonso Dev. Design Clean & Code.</p>
+        </div>
+    </footer>
+
+    <script>
+        const projetos = [
+            {
+                titulo: "E-commerce App",
+                desc: "Plataforma completa com checkout e integração de API.",
+                techs: ["React", "Node.js"],
+                link: "#"
+            },
+            {
+                titulo: "Dashboard de Finanças",
+                desc: "Visualização de dados complexos com gráficos interativos.",
+                techs: ["Next.js", "Chart.js"],
+                link: "#"
+            }
+        ];
+
+        const grid = document.getElementById('project-grid');
+        projetos.forEach(p => {
+            const card = `
+                <div class="group p-8 bg-slate-800/40 rounded-3xl border border-slate-800 hover:border-blue-500/50 hover:bg-slate-800 transition-all duration-500">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        ${p.techs.map(t => `<span class="text-[10px] font-black uppercase tracking-widest bg-blue-900/40 text-blue-400 px-3 py-1 rounded-lg">${t}</span>`).join('')}
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-3 text-white">${p.titulo}</h3>
+                    <p class="text-slate-400 mb-6 leading-relaxed">${p.desc}</p>
+                    <a href="${p.link}" class="inline-flex items-center gap-2 font-bold text-blue-500 hover:gap-4 transition-all">
+                        Explorar Projeto <span>→</span>
+                    </a>
+                </div>
+            `;
+            grid.innerHTML += card;
+        });
+    </script>
+</body>
+</html>
